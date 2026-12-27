@@ -8,9 +8,7 @@
 - [HTTP Form-based Authentication and DNS](#http-form-based-authentication-and-dns)
 - [Capturing and Analyzing a Telnet Session](#capturing-and-analyzing-a-telnet-session)
 - [Capturing and Analyzing SSH Sessions](#capturing-and-analyzing-ssh-sessions)
-- [Basic HTTP Authentication](#basic-http-authentication)
 - [Generate, Capture, Analyze, and Decrypt HTTPS Traffic](#generate-capture-analyze-and-decrypt-https-traffic)
-- [Basic HTTP Authentication](#basic-http-authentication)
 - [Contact](#contact)
 
 ## Introduction:
